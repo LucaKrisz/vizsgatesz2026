@@ -1,0 +1,1 @@
+# vizsgatesz2026
